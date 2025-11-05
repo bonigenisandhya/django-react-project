@@ -1,0 +1,42 @@
+.main-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero {
+  background: linear-gradient(to right, #f7f7f7, #e8f0ff);
+  padding: 60px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero input {
+  margin-top: 20px;
+  padding: 10px;
+  width: 60%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.ecosystem {
+  margin-top: 50px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 220px;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
